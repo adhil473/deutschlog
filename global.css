@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "nativewind/theme";
+
+@theme {
+  --color-canvas: #0B1120;
+  --color-surface: #111827;
+  --color-surface-elevated: #1E293B;
+  --color-border-subtle: #1F2937;
+  --color-border-strong: #334155;
+
+  --color-der: #3B82F6;
+  --color-die: #EF4444;
+  --color-das: #22C55E;
+  --color-none: #64748B;
+}
